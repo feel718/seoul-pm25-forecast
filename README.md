@@ -94,8 +94,7 @@ seoul-pm25-forecast/
 │  ├─ collect_air.py            서울시 대기질 내려받기 (키 불필요)
 │  ├─ collect_weather.py        기상청 ASOS 시간자료 (DATA_GO_KR_KEY 필요)
 │  ├─ build_dataset.py          패널(머신러닝용) + 72시간 시퀀스(딥러닝용)
-│  ├─ build_notebook.py         분석 노트북 생성
-│  └─ make_pdf.py               웹 페이지 → PDF
+│  └─ build_notebook.py         분석 노트북 생성
 ├─ pm25_forecast.ipynb / .html  분석 노트북 (실행 결과 포함)
 ├─ figures/                     그림 7장
 ├─ portfolio_data/              결과 표와 숫자(stats.json)
